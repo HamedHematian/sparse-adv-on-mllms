@@ -10,9 +10,6 @@ Sparse adversarial attacks on multimodal large language models (MLLMs). This is 
 ```bash
 <<<<<<< HEAD
 gdown 19Lgn85gOZyrm9NTGxvpOQkgoLkc3_Hu-
-=======
-gdown --id <FILE_ID>
->>>>>>> 61bb9129cdf623fe746ab50403182994778a4dd8
 unzip cs594_data.zip
 chmod +x install.sh
 ./install.sh
