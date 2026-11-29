@@ -40,4 +40,6 @@ python search_fista.py
 | `CS594/plot_utils.py` | Plotting functions used in the report and presentation. |
 | `CS594/case_studies.ipynb` | Notebook for the case studies. |
 | `CS594/results.ipynb` | Notebook for analyzing the results. |
+| `CS594/GIFT/` | code for the GIFT paper |
 | `CS594_LOGS/` | Saved results for the different methods. |
+
