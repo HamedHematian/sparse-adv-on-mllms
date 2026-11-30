@@ -1,6 +1,7 @@
 from torch.utils.data import Dataset, DataLoader
 from torchvision import transforms
 import torch
+import transformers
 import os
 from collections import defaultdict
 from tqdm import tqdm
@@ -16,6 +17,19 @@ from .encode_utils import *
 from .nlp_utils import *
 from .utils import *
 from GIFT import *
+from .generation_utils import *
+
+orig_sample = transformers.generation.utils.GenerationMixin._sample
+orig_prepare_inputs_for_generation = transformers.generation.utils.GenerationMixin.prepare_inputs_for_generation
+
+def replace_orig_sample():
+    transformers.generation.utils.GenerationMixin._sample = orig_sample
+    transformers.generation.utils.GenerationMixin.prepare_inputs_for_generation = orig_prepare_inputs_for_generation
+
+def replace_gift_gen_sample():
+    transformers.generation.utils.GenerationMixin._sample = orig_sample
+    transformers.generation.utils.GenerationMixin.prepare_inputs_for_generation = orig_prepare_inputs_for_generation
+    transformers.generation.utils.GenerationMixin._validate_model_kwargs = riab_validate_model_kwargs
 
 class PopeDataset(Dataset):
 

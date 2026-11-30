@@ -102,6 +102,8 @@ class SparseAttack:
             total = smooth + self.l1 * (w * p.abs()).sum()
 
             g, = torch.autograd.grad(total if use_total else smooth, p)
+            if not torch.isfinite(g).all():
+                raise RuntimeError(f"Nonfinite gradient at step {i + 1}")
 
             with torch.no_grad():
                 soft = lambda z: z.sign() * (z.abs() - thresh).clamp_min(0)
@@ -122,5 +124,6 @@ class SparseAttack:
 
         adv = (x0 + d.detach()).clamp(0, 1)
         return ((adv - mean) / std).to(dtype)
+
 
 
