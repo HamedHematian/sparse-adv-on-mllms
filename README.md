@@ -8,10 +8,12 @@ Sparse adversarial attacks on multimodal large language models (MLLMs). This is 
 2. Unzip it, then run the install script.
 
 ```bash
-gdown 19Lgn85gOZyrm9NTGxvpOQkgoLkc3_Hu-
-unzip cs594_data.zip
+cd sparse-adv-on-mllms
 chmod +x install.sh
 ./install.sh
+gdown 19Lgn85gOZyrm9NTGxvpOQkgoLkc3_Hu-
+unzip cs594_data.zip
+mkdir CS594_LOGS
 ```
 
 ## Usage

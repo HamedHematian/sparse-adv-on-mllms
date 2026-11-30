@@ -20,7 +20,6 @@ import torch.nn.functional as F
 import spacy
 
 from CS594 import *
-from CS594.GIFT import *
 
 
 # qwenvl-2
