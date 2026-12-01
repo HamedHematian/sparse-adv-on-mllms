@@ -8,6 +8,7 @@ Sparse adversarial attacks on multimodal large language models (MLLMs). This is 
 2. Unzip it, then run the install script.
 
 ```bash
+git clone https://github.com/HamedHematian/sparse-adv-on-mllms
 cd sparse-adv-on-mllms
 chmod +x install.sh
 ./install.sh
