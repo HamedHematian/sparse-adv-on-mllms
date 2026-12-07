@@ -14,14 +14,13 @@ chmod +x install.sh
 ./install.sh
 gdown 19Lgn85gOZyrm9NTGxvpOQkgoLkc3_Hu-
 unzip cs594_data.zip
-mkdir CS594_LOGS
 ```
 
 ## Usage
 
 To run validation and testing for an optimizer, run the matching `search_{optimizer}.py` script.
 
-Supported optimizers: `ista`, `fista`, `subgrad`, `pgd`, `pgd_l1`.
+Supported optimizers: `ista`, `fista`, `pgd`, `pgd_l1`.
 
 ```bash
 python search_fista.py
@@ -40,8 +39,8 @@ python search_fista.py
 | `CS594/utils.py` | Miscellaneous utilities. |
 | `CS594/main.py` | Main functions for the hyperparameter search and testing. |
 | `CS594/plot_utils.py` | Plotting functions used in the report and presentation. |
-| `CS594/case_studies.ipynb` | Notebook for the case studies. |
+| `CS594/Case_Studies.ipynb` | Notebook for the case and demo. |
 | `CS594/results.ipynb` | Notebook for analyzing the results. |
-| `CS594/GIFT/` | code for the GIFT paper |
+| `GIFT/` | code for the GIFT paper |
 | `CS594_LOGS/` | Saved results for the different methods. |
 
